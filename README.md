@@ -45,4 +45,15 @@ Here are some ideas to get you started:
 - 📫 How to reach me: through my linked in .
 - 😄 Pronouns: her/she
 - ⚡ Fun fact: : I love learning new things, turning challenges into opportunities, and making memories along the way!
+- ---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yashaswi2606&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashaswi2606&layout=compact&theme=tokyonight" />
+</p>
 -->
