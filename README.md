@@ -3,7 +3,7 @@ Aspiring Software Developer | Technology Enthusiast | Lifelong Learner
 Welcome to my GitHub profile!
 
 I'm Yashaswi, a passionate developer interested in software development, problem-solving, and exploring emerging technologies. I enjoy building projects, experimenting with new ideas, and continuously expanding my technical knowledge.
-<!-
+
 ## 🛠️ Technical Skills
 - Programming: Java (Learning)
 - Web Development: HTML, CSS (Learning)
