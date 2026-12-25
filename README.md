@@ -4,6 +4,25 @@ Welcome to my GitHub profile!
 
 I'm Yashaswi, a passionate developer interested in software development, problem-solving, and exploring emerging technologies. I enjoy building projects, experimenting with new ideas, and continuously expanding my technical knowledge.
 <!--
+## 🛠️ Technical Skills
+- Programming: Java (Learning)
+- Web Development: HTML, CSS (Learning)
+- Tools: Git & GitHub
+
+## 📚 Currently Learning
+- Java Programming
+- Data Structures and Algorithms
+- Web Development
+- Artificial Intelligence & Machine Learning
+
+## 💻 Projects
+- 🚀 My First Personal Website (Coming Soon)
+
+## 🤝 Connect With Me
+- GitHub: https://github.com/yashaswi2606
+
+---
+⭐ Always learning, always growing!
 **yashaswi2606/yashaswi2606** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
