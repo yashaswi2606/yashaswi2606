@@ -3,7 +3,17 @@ Aspiring Software Developer | Technology Enthusiast | Lifelong Learner
 Welcome to my GitHub profile!
 
 I'm Yashaswi, a passionate developer interested in software development, problem-solving, and exploring emerging technologies. I enjoy building projects, experimenting with new ideas, and continuously expanding my technical knowledge.
+---
 
+## 💻 Languages & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 ## 🛠️ Technical Skills
 - Programming: Java (Learning)
 - Web Development: HTML, CSS (Learning)
