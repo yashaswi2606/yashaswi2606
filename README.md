@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there, I'm Yashaswi 👋
+Aspiring Software Developer | Technology Enthusiast | Lifelong Learner
+Welcome to my GitHub profile!
 
+I'm Yashaswi, a passionate developer interested in software development, problem-solving, and exploring emerging technologies. I enjoy building projects, experimenting with new ideas, and continuously expanding my technical knowledge.
 <!--
 **yashaswi2606/yashaswi2606** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭  I'm currently working on improving my development skills.
+- 🌱 I’m currently learning Java and GITHUB
+- 👯 I’m looking to collaborate on interesting projects and connecting with developers.
+- 🤔 I’m looking for help with learning new technologies, solving problems, and exploring creative ideas.
+- 💬 Ask me about Computer Science, coding, academics, and anything interesting! 
+- 📫 How to reach me: through my linked in .
+- 😄 Pronouns: her/she
+- ⚡ Fun fact: : I love learning new things, turning challenges into opportunities, and making memories along the way!
 -->
